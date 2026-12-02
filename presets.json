@@ -1,0 +1,285 @@
+{
+  "version": 2,
+  "updated": "2026-12-02",
+  "common": {
+    "VSync@0": "disabled",
+    "VSyncInMenu@0": "disabled",
+    "MotionBlur@0": "Off",
+    "WeaponMotionBlur@0": "false",
+    "EnableVelocityBasedBlur@0": "false",
+    "DofEnable@0": "Off",
+    "DofWeaponDisable@0": "true",
+    "DofWorldDisable@0": "true",
+    "FocusedMode@0": "false",
+    "SkipIntro@1": "true",
+    "SkipSeasonIntroVideo@0": "true",
+    "DisplayMode@0": "Fullscreen",
+    "DynamicSceneResolution@0": "false",
+    "SustainabilityMenuSceneResolution@0": "off",
+    "SustainabilityReduceQualityIdle@0": "off",
+    "SustainabilityPauseRendering@0": "false",
+    "EnableOfflineGameUpdater@0": "false",
+    "ConfigCloudStorageEnabled@0": "false",
+    "ShowBlood@0": "false",
+    "ShowBrass@0": "false"
+  },
+  "profiles": {
+    "Balance": {
+      "desc": "Gute Optik bei stabil hohen FPS. Für die meisten Systeme der beste Start.",
+      "edition": "free",
+      "values": {
+        "GraphicsQuality@0": "Balanced",
+        "TextureQuality@0": 2,
+        "TextureFilter@0": "aniso 8x",
+        "ModelQuality@0": "Medium Quality",
+        "ParticleQuality@0": "low",
+        "ShadowQuality@0": "Medium",
+        "ShadowFilteringQuality@0": "Medium",
+        "ScreenSpaceShadowQuality@0": "Low",
+        "ShadingQuality@0": "High",
+        "ShaderQuality@0": "Medium",
+        "SSRQuality@0": "Low",
+        "SSRQuality@1": "Low",
+        "AmbientLightingQuality@0": "Medium",
+        "VolumetricQuality@0": "QUALITY_MEDIUM",
+        "VolumetricQuality@1": "QUALITY_MEDIUM",
+        "TerrainQuality@0": "Medium",
+        "Tessellation@0": "1_Near",
+        "WeatherGridVolumesQuality@0": "Low",
+        "WaterCausticsMode@0": "Low Quality",
+        "DeferredPhysics@0": "Medium Quality",
+        "DepthOfFieldQuality@0": "Low",
+        "WorldStreamingQuality@0": "High",
+        "BulletImpacts@0": "true",
+        "CorpseLimit@0": 10,
+        "VRS@0": "true",
+        "ReflectionProbeHalfResolution@0": "true",
+        "SubdivisionLevel@0": 2,
+        "DxrMode@0": "Off",
+        "DxrMode@1": "Off",
+        "CinematicQuality@0": "true",
+        "VideoMemoryScaleMP@0": 0.8,
+        "CapFps@0": "false",
+        "MaxFpsInGame@0": 300,
+        "MaxFpsInMenu@0": 90,
+        "MaxFpsOutOfFocus@0": 30
+      }
+    },
+    "Qualität": {
+      "desc": "Volle Qualität für starke Grafikkarten. Kostet deutlich FPS.",
+      "edition": "free",
+      "values": {
+        "GraphicsQuality@0": "Ultra",
+        "TextureQuality@0": 3,
+        "TextureFilter@0": "aniso 16x",
+        "ModelQuality@0": "High Quality",
+        "ParticleQuality@0": "high",
+        "ShadowQuality@0": "Very_High",
+        "ShadowFilteringQuality@0": "High",
+        "ScreenSpaceShadowQuality@0": "High",
+        "ShadingQuality@0": "High",
+        "ShaderQuality@0": "Default",
+        "SSRQuality@0": "High",
+        "SSRQuality@1": "High",
+        "AmbientLightingQuality@0": "High",
+        "VolumetricQuality@0": "QUALITY_HIGH",
+        "VolumetricQuality@1": "QUALITY_HIGH",
+        "TerrainQuality@0": "Very High",
+        "Tessellation@0": "2_All",
+        "WeatherGridVolumesQuality@0": "High",
+        "WaterCausticsMode@0": "High Quality",
+        "WaterWaveWetness@0": "true",
+        "DeferredPhysics@0": "High Quality",
+        "DepthOfFieldQuality@0": "High",
+        "WorldStreamingQuality@0": "High",
+        "BulletImpacts@0": "true",
+        "PersistentDamageLayer@0": "true",
+        "CorpseLimit@0": 28,
+        "VRS@0": "false",
+        "ReflectionProbeHalfResolution@0": "false",
+        "SubdivisionLevel@0": 4,
+        "CinematicQuality@0": "true",
+        "VideoMemoryScaleMP@0": 0.9,
+        "CapFps@0": "false",
+        "MaxFpsInGame@0": 300,
+        "MaxFpsInMenu@0": 120,
+        "MaxFpsOutOfFocus@0": 30
+      }
+    },
+    "Max Performance": {
+      "desc": "Höchste Bildrate und geringste Latenz. Alles Unnötige aus, Texturen bleiben scharf.",
+      "edition": "premium",
+      "values": {
+        "GraphicsQuality@0": "Minimum",
+        "TextureQuality@0": 2,
+        "TextureFilter@0": "aniso 4x",
+        "ModelQuality@0": "Low Quality",
+        "ParticleQuality@0": "very low",
+        "ShadowQuality@0": "Very_Low",
+        "ShadowFilteringQuality@0": "Low",
+        "ScreenSpaceShadowQuality@0": "Off",
+        "ShadingQuality@0": "Low",
+        "ShaderQuality@0": "Low",
+        "SSRQuality@0": "Off",
+        "SSRQuality@1": "Off",
+        "AmbientLightingQuality@0": "Off",
+        "VolumetricQuality@0": "QUALITY_LOW",
+        "VolumetricQuality@1": "QUALITY_LOW",
+        "TerrainQuality@0": "Very Low",
+        "Tessellation@0": "0_Off",
+        "WeatherGridVolumesQuality@0": "Off",
+        "WaterCausticsMode@0": "Off",
+        "WaterWaveWetness@0": "false",
+        "DeferredPhysics@0": "Low Quality",
+        "DepthOfFieldQuality@0": "Low",
+        "WorldStreamingQuality@0": "Low",
+        "BulletImpacts@0": "false",
+        "PersistentDamageLayer@0": "false",
+        "CorpseLimit@0": 0,
+        "VRS@0": "true",
+        "ReflectionProbeHalfResolution@0": "true",
+        "SubdivisionLevel@0": 0,
+        "DxrMode@0": "Off",
+        "DxrMode@1": "Off",
+        "CinematicQuality@0": "false",
+        "HDR@0": "Off",
+        "VideoMemoryScaleMP@0": 0.75,
+        "CapFps@0": "false",
+        "MaxFpsInGame@0": 300,
+        "MaxFpsInMenu@0": 60,
+        "MaxFpsOutOfFocus@0": 30
+      }
+    }
+  },
+  "sound": {
+    "Footsteps Max": {
+      "desc": "Schritte maximal hervorheben, Bass und Explosionen deutlich leiser.",
+      "edition": "premium",
+      "preamp": -7,
+      "filters": [
+        [
+          "HP",
+          40,
+          0,
+          0.7
+        ],
+        [
+          "LS",
+          120,
+          -8,
+          0.7
+        ],
+        [
+          "PK",
+          250,
+          -3,
+          1
+        ],
+        [
+          "PK",
+          900,
+          2,
+          1.2
+        ],
+        [
+          "PK",
+          2200,
+          6,
+          1
+        ],
+        [
+          "PK",
+          4200,
+          5,
+          1.4
+        ],
+        [
+          "HS",
+          9000,
+          -3,
+          0.7
+        ]
+      ]
+    },
+    "Footsteps Balanced": {
+      "desc": "Schritte klar hörbar, Waffen und Bass bleiben natürlich.",
+      "edition": "free",
+      "preamp": -5,
+      "filters": [
+        [
+          "HP",
+          30,
+          0,
+          0.7
+        ],
+        [
+          "LS",
+          110,
+          -4,
+          0.7
+        ],
+        [
+          "PK",
+          2400,
+          4,
+          1
+        ],
+        [
+          "PK",
+          4500,
+          3,
+          1.4
+        ],
+        [
+          "HS",
+          10000,
+          -1.5,
+          0.7
+        ]
+      ]
+    },
+    "Even Mix": {
+      "desc": "Ausgeglichener Klang, laute Bassspitzen gezähmt, Mitten präsenter.",
+      "edition": "premium",
+      "preamp": -3,
+      "filters": [
+        [
+          "HP",
+          30,
+          0,
+          0.7
+        ],
+        [
+          "LS",
+          100,
+          -5,
+          0.7
+        ],
+        [
+          "PK",
+          1500,
+          1.5,
+          0.8
+        ],
+        [
+          "PK",
+          3000,
+          2,
+          1
+        ],
+        [
+          "HS",
+          8000,
+          -2,
+          0.7
+        ]
+      ]
+    },
+    "Neutral": {
+      "desc": "Keine Änderung, zum Zurücksetzen.",
+      "edition": "free",
+      "preamp": 0,
+      "filters": []
+    }
+  }
+}
